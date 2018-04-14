@@ -1,0 +1,1 @@
+To convert a VGG-16 or VGG-19 `.caffemodel` to PyTorch for use with pytorch-convis, use [jcjohnson](https://github.com/jcjohnson)'s [pytorch-vgg](https://github.com/jcjohnson/pytorch-vgg) conversion tool. 
